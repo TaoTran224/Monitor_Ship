@@ -18,3 +18,33 @@ UARTDataType RS232_Rec;
 UARTDataType DBG_Rec;
 
 BeaconType Beacon;
+
+void Button_Process(void)
+{
+
+}
+
+void ButtonLight_Process(void)
+{
+
+}
+
+void Input_Process(void)
+{
+
+}
+
+void PC_Process(void)
+{
+
+}
+
+void Ultrasonic_Process(void)
+{
+
+}
+
+void LED_Process(void)
+{
+
+}

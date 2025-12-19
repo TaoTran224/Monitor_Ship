@@ -1,51 +1,51 @@
 ###############################################################################
 #
-# IAR ELF Linker V9.10.2.313/W64 for ARM                  18/Dec/2025  22:23:32
+# IAR ELF Linker V9.10.2.313/W64 for ARM                  19/Dec/2025  10:27:54
 # Copyright 2007-2021 IAR Systems AB.
 #
 #    Output file  =
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Exe\Monitor.out
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Exe\Monitor.out
 #    Map file     =
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\List\Monitor.map
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\List\Monitor.map
 #    Command line =
 #        -f
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Exe\Monitor.out.rsp
-#        (D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\App\Src\app.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\App\Src\board.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Common\Src\calculator.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core\gpio.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\App\Src\interrupt.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core\iwdg.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Common\Src\log.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core\main.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\EWARM\startup_stm32f103xe.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_cortex.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_dma.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_exti.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_flash.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_flash_ex.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_gpio.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_gpio_ex.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_iwdg.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core\stm32f1xx_hal_msp.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_pwr.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_rcc.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_rcc_ex.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_tim.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_tim_ex.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_uart.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core\stm32f1xx_it.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\CMSIS\system_stm32f1xx.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core\tim.o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core\usart.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Exe\Monitor.out.rsp
+#        (D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\App\Src\app.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\App\Src\board.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Common\Src\calculator.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core\gpio.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\App\Src\interrupt.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core\iwdg.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Common\Src\log.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core\main.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\EWARM\startup_stm32f103xe.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_cortex.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_dma.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_exti.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_flash.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_flash_ex.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_gpio.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_gpio_ex.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_iwdg.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core\stm32f1xx_hal_msp.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_pwr.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_rcc.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_rcc_ex.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_tim.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_tim_ex.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver\stm32f1xx_hal_uart.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core\stm32f1xx_it.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\CMSIS\system_stm32f1xx.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core\tim.o
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core\usart.o
 #        --no_out_extension -o
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Exe\Monitor.out
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Exe\Monitor.out
 #        --redirect _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb
 #        --map
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\List\Monitor.map
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\List\Monitor.map
 #        --config
-#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM/stm32f103xe_flash.icf
+#        D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM/stm32f103xe_flash.icf
 #        --semihosting --entry __iar_program_start --vfe --text_out locale)
 #
 ###############################################################################
@@ -257,19 +257,19 @@ command line/config:
     -------------------------------------------------
     Total:
 
-D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\App\Src: [1]
+D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\App\Src: [1]
     app.o                                         108
     board.o                     224                 2
     interrupt.o                 212                 2
     -------------------------------------------------
     Total:                      436               112
 
-D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\EWARM: [2]
+D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\EWARM: [2]
     startup_stm32f103xe.o       544
     -------------------------------------------------
     Total:                      544
 
-D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core: [3]
+D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core: [3]
     gpio.o                      452
     iwdg.o                       44                12
     main.o                       28
@@ -280,16 +280,16 @@ D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\App
     -------------------------------------------------
     Total:                    1'212               300
 
-D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Common\Src: [4]
+D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Common\Src: [4]
     -------------------------------------------------
     Total:
 
-D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\CMSIS: [5]
+D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\CMSIS: [5]
     system_stm32f1xx.o           20       12        4
     -------------------------------------------------
     Total:                       20       12        4
 
-D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver: [6]
+D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver: [6]
     stm32f1xx_hal.o             168       12       12
     stm32f1xx_hal_cortex.o      196
     stm32f1xx_hal_dma.o         348
@@ -480,12 +480,12 @@ uwTickFreq              0x2000'0000    0x1  Data  Gb  stm32f1xx_hal.o [6]
 uwTickPrio              0x2000'0008    0x4  Data  Gb  stm32f1xx_hal.o [6]
 
 
-[1] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\App\Src
-[2] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\EWARM
-[3] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Application\User\Core
-[4] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Common\Src
-[5] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\CMSIS
-[6] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver
+[1] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\App\Src
+[2] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\EWARM
+[3] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Application\User\Core
+[4] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Common\Src
+[5] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\CMSIS
+[6] = D:\Firmware_TNT\5_DA_2025\6_mach_tau_thuy\Firmware\Prj_Monitor\EWARM\Monitor\Obj\Drivers\STM32F1xx_HAL_Driver
 [7] = dl7M_tlf.a
 [8] = rt7M_tl.a
 [9] = shb_l.a

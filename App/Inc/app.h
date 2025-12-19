@@ -19,8 +19,7 @@ typedef struct
     uint8_t S_STARTUP : 1;
 	uint8_t S_PROCESS_BUTTON : 1;
     uint8_t S_PROCESS_PC : 1;
-    uint8_t S_PROCESS_LORA : 1;
-    uint8_t S_WAIT_LORA_BEACON : 1;
+    uint8_t S_PROCESS_ULTRASONIC : 1;
     uint8_t S_SEND_DBG : 1;
 } BITS;
 
@@ -70,5 +69,11 @@ void DBG_SendBuffer(uint8_t* buf, uint16_t len);
 void DBG_SendStr(char* str);
 #endif
 
+void Button_Process(void);
+void ButtonLight_Process(void);
+void Input_Process(void);
+void PC_Process(void);
+void Ultrasonic_Process(void);
+void LED_Process(void);
 
 #endif
